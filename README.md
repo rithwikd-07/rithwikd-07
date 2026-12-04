@@ -1,6 +1,6 @@
 <h1 align="center">Dokku Rithwik</h1>
 
-<p align="center">Computer Science & Data Science · Machine Learning · Cybersecurity · IoT</p>
+<p align="center">Computer Science & Data Science </p>
 
 <p align="center"><a href="https://rithwik07.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/rithwik07/">LinkedIn</a> · <a href="mailto:rithwikd0033@gmail.com">Email</a></p>
 
